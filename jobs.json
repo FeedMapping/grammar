@@ -2,20 +2,136 @@
   "total_count": 2,
   "jobs": [
     {
-      "id": 156668706024,
-      "run_id": 50769543595,
-      "workflow_name": "COmpendium of RElations: Hyperopt¹",
+      "id": 156920386580,
+      "run_id": 50843118089,
+      "workflow_name": "COmpendium of RElations: Hyperopt²",
       "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/FeedMapping/syntax/actions/runs/50769543595",
+      "run_url": "https://api.github.com/repos/FeedMapping/syntax/actions/runs/50843118089",
       "run_attempt": 1,
-      "node_id": "CR_kwDOIVmCFs8AAAAkei686A",
-      "head_sha": "7db825f1790891f86b83bf0d11a209d65a86c229",
-      "url": "https://api.github.com/repos/FeedMapping/syntax/actions/jobs/156668706024",
-      "html_url": "https://github.com/FeedMapping/syntax/actions/runs/50769543595/job/156668706024",
+      "node_id": "CR_kwDOIVmCFs8AAAAkiS8UFA",
+      "head_sha": "b5ff33d20ba2ddde0579548168cc95d967d66f4c",
+      "url": "https://api.github.com/repos/FeedMapping/syntax/actions/jobs/156920386580",
+      "html_url": "https://github.com/FeedMapping/syntax/actions/runs/50843118089/job/156920386580",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-21T16:12:59Z",
+      "started_at": "2026-12-21T16:13:06Z",
+      "completed_at": "2026-12-21T21:22:07Z",
+      "name": "lexering (ubuntu-latest, 1)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-21T16:13:06Z",
+          "completed_at": "2026-12-21T16:13:30Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-21T16:13:30Z",
+          "completed_at": "2026-12-21T16:13:31Z"
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-21T16:13:31Z",
+          "completed_at": "2026-12-21T16:13:58Z"
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-21T16:13:58Z",
+          "completed_at": "2026-12-21T16:16:14Z"
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-21T16:16:14Z",
+          "completed_at": "2026-12-21T16:21:51Z"
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-21T16:21:51Z",
+          "completed_at": "2026-12-21T21:22:04Z"
+        },
+        {
+          "name": "Post 🏃‍♂️ Lexering Runner",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-21T21:22:04Z",
+          "completed_at": "2026-12-21T21:22:04Z"
+        },
+        {
+          "name": "Post 🪂 Feed Mapping",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-21T21:22:04Z",
+          "completed_at": "2026-12-21T21:22:04Z"
+        },
+        {
+          "name": "Post ⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-21T21:22:04Z",
+          "completed_at": "2026-12-21T21:22:04Z"
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-21T21:22:04Z",
+          "completed_at": "2026-12-21T21:22:05Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-21T21:22:05Z",
+          "completed_at": "2026-12-21T21:22:06Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/FeedMapping/syntax/check-runs/156920386580",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000002641,
+      "runner_name": "GitHub Actions 1000002641",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 156920387145,
+      "run_id": 50843118089,
+      "workflow_name": "COmpendium of RElations: Hyperopt²",
+      "head_branch": "v0",
+      "run_url": "https://api.github.com/repos/FeedMapping/syntax/actions/runs/50843118089",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOIVmCFs8AAAAkiS8WSQ",
+      "head_sha": "b5ff33d20ba2ddde0579548168cc95d967d66f4c",
+      "url": "https://api.github.com/repos/FeedMapping/syntax/actions/jobs/156920387145",
+      "html_url": "https://github.com/FeedMapping/syntax/actions/runs/50843118089/job/156920387145",
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-21T09:25:21Z",
-      "started_at": "2026-12-21T14:34:24Z",
+      "created_at": "2026-12-21T16:12:59Z",
+      "started_at": "2026-12-21T21:22:11Z",
       "completed_at": null,
       "name": "lexering (macos-15-intel, 2)",
       "steps": [
@@ -24,23 +140,23 @@
           "status": "completed",
           "conclusion": "success",
           "number": 1,
-          "started_at": "2026-12-21T14:34:25Z",
-          "completed_at": "2026-12-21T14:35:27Z"
+          "started_at": "2026-12-21T21:22:12Z",
+          "completed_at": "2026-12-21T21:23:14Z"
         },
         {
           "name": "📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
+          "status": "in_progress",
+          "conclusion": null,
           "number": 2,
-          "started_at": "2026-12-21T14:35:27Z",
-          "completed_at": "2026-12-21T14:35:33Z"
+          "started_at": "2026-12-21T21:23:14Z",
+          "completed_at": null
         },
         {
           "name": "⚙️ Build Maps",
-          "status": "in_progress",
+          "status": "pending",
           "conclusion": null,
           "number": 3,
-          "started_at": "2026-12-21T14:35:33Z",
+          "started_at": null,
           "completed_at": null
         },
         {
@@ -68,14 +184,6 @@
           "completed_at": null
         },
         {
-          "name": "Post ⚙️ Build Maps",
-          "status": "pending",
-          "conclusion": null,
-          "number": 11,
-          "started_at": null,
-          "completed_at": null
-        },
-        {
           "name": "Post 📥 Checkout",
           "status": "pending",
           "conclusion": null,
@@ -84,128 +192,12 @@
           "completed_at": null
         }
       ],
-      "check_run_url": "https://api.github.com/repos/FeedMapping/syntax/check-runs/156668706024",
+      "check_run_url": "https://api.github.com/repos/FeedMapping/syntax/check-runs/156920387145",
       "labels": [
         "macos-15-intel"
       ],
-      "runner_id": 1000002593,
-      "runner_name": "GitHub Actions 1000002593",
-      "runner_group_id": 0,
-      "runner_group_name": "GitHub Actions"
-    },
-    {
-      "id": 156668706622,
-      "run_id": 50769543595,
-      "workflow_name": "COmpendium of RElations: Hyperopt¹",
-      "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/FeedMapping/syntax/actions/runs/50769543595",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOIVmCFs8AAAAkei6_Pg",
-      "head_sha": "7db825f1790891f86b83bf0d11a209d65a86c229",
-      "url": "https://api.github.com/repos/FeedMapping/syntax/actions/jobs/156668706622",
-      "html_url": "https://github.com/FeedMapping/syntax/actions/runs/50769543595/job/156668706622",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-21T09:25:21Z",
-      "started_at": "2026-12-21T09:25:28Z",
-      "completed_at": "2026-12-21T14:34:21Z",
-      "name": "lexering (ubuntu-latest, 1)",
-      "steps": [
-        {
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 1,
-          "started_at": "2026-12-21T09:25:28Z",
-          "completed_at": "2026-12-21T09:25:49Z"
-        },
-        {
-          "name": "📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 2,
-          "started_at": "2026-12-21T09:25:49Z",
-          "completed_at": "2026-12-21T09:25:50Z"
-        },
-        {
-          "name": "⚙️ Build Maps",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 3,
-          "started_at": "2026-12-21T09:25:50Z",
-          "completed_at": "2026-12-21T09:26:18Z"
-        },
-        {
-          "name": "🪂 Feed Mapping",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 4,
-          "started_at": "2026-12-21T09:26:18Z",
-          "completed_at": "2026-12-21T09:28:39Z"
-        },
-        {
-          "name": "🏃‍♂️ Lexering Runner",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 5,
-          "started_at": "2026-12-21T09:28:39Z",
-          "completed_at": "2026-12-21T09:34:05Z"
-        },
-        {
-          "name": "📋 Generate Outputs",
-          "status": "completed",
-          "conclusion": "failure",
-          "number": 6,
-          "started_at": "2026-12-21T09:34:05Z",
-          "completed_at": "2026-12-21T14:34:18Z"
-        },
-        {
-          "name": "Post 🏃‍♂️ Lexering Runner",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 9,
-          "started_at": "2026-12-21T14:34:18Z",
-          "completed_at": "2026-12-21T14:34:18Z"
-        },
-        {
-          "name": "Post 🪂 Feed Mapping",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 10,
-          "started_at": "2026-12-21T14:34:18Z",
-          "completed_at": "2026-12-21T14:34:18Z"
-        },
-        {
-          "name": "Post ⚙️ Build Maps",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 11,
-          "started_at": "2026-12-21T14:34:18Z",
-          "completed_at": "2026-12-21T14:34:18Z"
-        },
-        {
-          "name": "Post 📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 12,
-          "started_at": "2026-12-21T14:34:18Z",
-          "completed_at": "2026-12-21T14:34:19Z"
-        },
-        {
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 13,
-          "started_at": "2026-12-21T14:34:19Z",
-          "completed_at": "2026-12-21T14:34:20Z"
-        }
-      ],
-      "check_run_url": "https://api.github.com/repos/FeedMapping/syntax/check-runs/156668706622",
-      "labels": [
-        "ubuntu-latest"
-      ],
-      "runner_id": 1000002568,
-      "runner_name": "GitHub Actions 1000002568",
+      "runner_id": 1000002666,
+      "runner_name": "GitHub Actions 1000002666",
       "runner_group_id": 0,
       "runner_group_name": "GitHub Actions"
     }
