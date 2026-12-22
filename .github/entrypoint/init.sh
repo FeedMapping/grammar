@@ -12,7 +12,7 @@ freqtrade_total_profit() {
   local PASS="YourPassword"
   local CONFIG="/home/runner/data_$2/config.json"
   
-  docker exec mydb bash -c "jq '.telegram.enabled = false' '$CONFIG' > /tmp/c && mv /tmp/c '$CONFIG'"
+  #docker exec mydb bash -c "jq '.telegram.enabled = false' '$CONFIG' > /tmp/c && mv /tmp/c '$CONFIG'"
   docker exec mydb supervisorctl start "freqtrade_$MODE" && sleep 120
 
   # Get running days
@@ -45,7 +45,7 @@ freqtrade_total_profit() {
   echo "TOTAL     : $TOTAL IDR"
 
   docker exec mydb supervisorctl stop "freqtrade_$MODE" && sleep 10
-  docker exec mydb bash -c "jq '.telegram.enabled = true' '$CONFIG' > /tmp/c && mv /tmp/c '$CONFIG'"
+  #docker exec mydb bash -c "jq '.telegram.enabled = true' '$CONFIG' > /tmp/c && mv /tmp/c '$CONFIG'"
 }
 
 set_config() {
@@ -305,7 +305,7 @@ elif [[ "${JOBS_ID}" == "3" ]]; then
 
       if [ "$(echo "$TOTAL1 <= 0" | bc -l)" -eq 1 ]; then
         MODE=freqtrade_live
-      elif [ "$(echo "$DAYS1 > 3 && $TOTAL1 > 0 && $TOTAL2 > $TOTAL1" | bc -l)" -eq 1 ]; then
+      elif [ "$(echo "$TOTAL1 > 0 && $TOTAL2 > $TOTAL1" | bc -l)" -eq 1 ]; then
         MODE=freqtrade_live
       fi
 
@@ -315,9 +315,7 @@ elif [[ "${JOBS_ID}" == "3" ]]; then
       exit 0
     fi
     
-    if [ $(echo "$DAYS1 > 3" | bc) -eq 1 ] && \
-      [ $(echo "$TOTAL1 > 0" | bc) -eq 1 ] && \
-      [ $(echo "$TOTAL1 > $TOTAL2" | bc) -eq 1 ]; then
+    if [ "$(echo "$TOTAL1 > 0 && $TOTAL1 > $TOTAL2 && $DAYS1 > 3" | bc -l)" -eq 1 ]; then
 
       echo "Dry-run is better than Live mode"
       docker exec mydb mv /home/runner/data_dry /home/runner/data_dry_
